@@ -12,6 +12,10 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-22: [Broad pass over adjacent fields: our scores are AND-count and width minimisation, a problem cryptography and logic synthesis already know](entries/2026-11-22-adjacent-fields-ideas.md) (n/a)
 
+## circuit-index
+
+- 2026-11-28: [DQI: the public 141f02ac saves 65.8k Toffolis against fixed4 with no CSWAP and a 20M-instruction classical prefix on the E registers](entries/2026-11-28-dqi-fixed4-vs-public-profile.md) (positive)
+
 ## circuit-viewer
 
 - 2026-11-25: [Circuit Explorer: invsqrt firing counts take 38 s, so the exact tier is cheap; the Circuits tab joins make plots-readme; no old analysis script is retired](entries/2026-11-25-explorer-exact-tier-and-plots.md) (positive)
@@ -244,6 +248,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-19: [invsqrt builder reproduced byte for byte in a sandbox; it executes 78 of its 255 Python files](entries/2026-11-19-invsqrt-reference-build.md) (positive)
 - 2026-11-19: [invsqrt port Stage C1: our wiring builds the 46-qubit line to within 0.5% of the reference and gives a per-patch ledger](entries/2026-11-19-invsqrt-port-wiring.md) (positive)
 - 2026-11-17: [invsqrt port plan: the builder is a pinned base plus 13 live-module patches, so the closure needs a runtime trace](entries/2026-11-17-invsqrt-port-plan.md) (inconclusive)
+
+## profile-diff
+
+- 2026-11-28: [DQI: the public 141f02ac saves 65.8k Toffolis against fixed4 with no CSWAP and a 20M-instruction classical prefix on the E registers](entries/2026-11-28-dqi-fixed4-vs-public-profile.md) (positive)
 
 ## promotion
 
