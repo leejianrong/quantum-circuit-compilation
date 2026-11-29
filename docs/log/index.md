@@ -8,6 +8,7 @@ Project and infrastructure work (the harness, the dashboard, the Kaggle runners,
 
 | Date | Type | Benchmark | Outcome | Entry | PRs |
 |---|---|---|---|---|---|
+| 2026-11-29 | correction | dqi | correction | [DQI: the E-dependent phase work costs the same in fixed4 and the public circuit (45.0k against 44.3k T); the 64k of the 65.8k gap is in the E-independent arithmetic](entries/2026-11-29-dqi-e-phase-not-the-gap.md) |  |
 | 2026-11-28 | run | infra | positive | [The 2026-11-26 refetch: a new dfthcsos package is 0.77% cheaper and is promoted (13.46x); the new dqi differs from best/ by 9 Toffolis; the new invsqrt is a repack](entries/2026-11-28-public-refetch-1126-checked.md) |  |
 | 2026-11-28 | experiment | dqi | positive | [DQI: the public 141f02ac saves 65.8k Toffolis against fixed4 with no CSWAP and a 20M-instruction classical prefix on the E registers](entries/2026-11-28-dqi-fixed4-vs-public-profile.md) |  |
 | 2026-11-28 | experiment | dfthcsos | negative | [dfthcsos: a penalised fit at the public 7-bit shape (9, 127, 46) does not survive 7-bit or 8-bit rounding, 0.180 and 0.119 against a 0.02 gate](entries/2026-11-28-dfthcsos-7bit-negative.md) |  |

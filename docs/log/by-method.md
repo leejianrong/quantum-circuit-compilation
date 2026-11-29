@@ -29,6 +29,10 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-12: [A loader whose cost is the table's GF(2) rank works, but our fit stalls at 0.029 and a rank budget cannot be imposed after rounding](entries/2026-11-12-dfthcsos-codesign.md) (negative)
 
+## condition-taint
+
+- 2026-11-29: [DQI: the E-dependent phase work costs the same in fixed4 and the public circuit (45.0k against 44.3k T); the 64k of the 65.8k gap is in the E-independent arithmetic](entries/2026-11-29-dqi-e-phase-not-the-gap.md) (correction)
+
 ## conditions
 
 - 2026-11-19: [DQI: the public 70x circuit conditions its gates the same way we do; the gap is unconditioned Toffolis (our 12,384 CSWAPs)](entries/2026-11-19-dqi-condition-statistics.md) (negative)
@@ -65,6 +69,10 @@ Entries grouped by the `methods` tags in their front matter.
 ## dashboard
 
 - 2026-11-25: [Circuits tab in the dashboard: make circuits runs before make dashboard, and bench promote builds the page for a promoted invsqrt circuit](entries/2026-11-25-circuits-tab.md) (positive)
+
+## dataflow
+
+- 2026-11-29: [DQI: the E-dependent phase work costs the same in fixed4 and the public circuit (45.0k against 44.3k T); the 64k of the 65.8k gap is in the E-independent arithmetic](entries/2026-11-29-dqi-e-phase-not-the-gap.md) (correction)
 
 ## dead-gate
 
