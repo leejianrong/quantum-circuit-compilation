@@ -246,6 +246,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-12: [invsqrt 101 qubits, ratio 10.65: the phase adder loses, signed-digit rows and lazy allocation win](entries/2026-11-12-invsqrt-phase-adder.md) (positive)
 - 2026-11-12: [invsqrt 121 qubits, ratio 8.40: serial and split phasing do not pay alone, the centered remainder does](entries/2026-11-12-invsqrt-bitserial.md) (positive)
 
+## phase-split
+
+- 2026-11-29: [DQI: the public 141f02ac is cheaper on both sides of the scan (-33k forward, -32k return) and has no narrow in-place extractor; fixed4 spends 157k T in one](entries/2026-11-29-dqi-public-has-no-narrow-extractor.md) (positive)
+
 ## port
 
 - 2026-11-22: [invsqrt port v17 Stage C1: our driver reproduces 70fe5f79 byte for byte, with a ledger row per stage](entries/2026-11-22-invsqrt-v17-driver.md) (positive)
@@ -462,3 +466,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-24: [Pebbling bound on the 43-qubit line: all 473 repeated Toffoli products span the peak width, so holding saves nothing](entries/2026-11-24-invsqrt-pebbling-bound.md) (negative)
 - 2026-11-22: [S2 on the v17 line: one qubit is 39 Toffolis, but the 43-qubit peak spans 27% of the steps in 287 segments](entries/2026-11-22-invsqrt-v17-width-profile.md) (negative)
+
+## working-set
+
+- 2026-11-29: [DQI: the public 141f02ac is cheaper on both sides of the scan (-33k forward, -32k return) and has no narrow in-place extractor; fixed4 spends 157k T in one](entries/2026-11-29-dqi-public-has-no-narrow-extractor.md) (positive)
