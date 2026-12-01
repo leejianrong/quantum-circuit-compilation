@@ -431,6 +431,10 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-14: [Our DQI circuit is 2.1% behind syed3000's, not where first guessed; the fused-finish switch fails with 1,512 of 3,072 phase errors](entries/2026-11-14-dqi-gap-survey.md) (inconclusive)
 
+## toffoli-roles
+
+- 2026-11-29: [DQI: the public 141f02ac applies 90% or more of its Toffolis directly to the 840 syndrome wires from the first gate; fixed4 reads them as controls into a 33-wire workspace for its first 70k T](entries/2026-11-29-dqi-public-works-in-place-on-s.md) (positive)
+
 ## trace
 
 - 2026-11-19: [invsqrt builder reproduced byte for byte in a sandbox; it executes 78 of its 255 Python files](entries/2026-11-19-invsqrt-reference-build.md) (positive)
@@ -469,4 +473,5 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## working-set
 
+- 2026-11-29: [DQI: the public 141f02ac applies 90% or more of its Toffolis directly to the 840 syndrome wires from the first gate; fixed4 reads them as controls into a 33-wire workspace for its first 70k T](entries/2026-11-29-dqi-public-works-in-place-on-s.md) (positive)
 - 2026-11-29: [DQI: the public 141f02ac is cheaper on both sides of the scan (-33k forward, -32k return) and has no narrow in-place extractor; fixed4 spends 157k T in one](entries/2026-11-29-dqi-public-has-no-narrow-extractor.md) (positive)
