@@ -326,6 +326,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-21: [Sandboxed build of syed3000's v17 invsqrt generator reproduces 70fe5f79 byte for byte; 178 stage modules executed](entries/2026-11-21-invsqrt-v17-reference-build.md) (positive)
 - 2026-11-19: [invsqrt builder reproduced byte for byte in a sandbox; it executes 78 of its 255 Python files](entries/2026-11-19-invsqrt-reference-build.md) (positive)
 
+## register-flow
+
+- 2026-12-03: [DQI: 79% of fixed4's CCX sit in two register-level kernels (runs of 42 and 99); the public 141f02ac has 3% there and 70% as single gates, with the same 9-gate block count](entries/2026-12-03-dqi-kernel-run-lengths.md) (positive)
+
 ## rematerialisation
 
 - 2026-11-24: [Pebbling bound on the 43-qubit line: all 473 repeated Toffoli products span the peak width, so holding saves nothing](entries/2026-11-24-invsqrt-pebbling-bound.md) (negative)
@@ -341,6 +345,10 @@ Entries grouped by the `methods` tags in their front matter.
 ## rounding
 
 - 2026-11-19: [S4 stage 3: our own dfthcsos goes from 2.50x to 3.28x (verified); 8 and 10 bits still fail the gate](entries/2026-11-19-spike-s4-stage3-own-3x.md) (positive)
+
+## run-lengths
+
+- 2026-12-03: [DQI: 79% of fixed4's CCX sit in two register-level kernels (runs of 42 and 99); the public 141f02ac has 3% there and 70% as single gates, with the same 9-gate block count](entries/2026-12-03-dqi-kernel-run-lengths.md) (positive)
 
 ## sandbox-build
 
