@@ -25,6 +25,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-25: [bench view: a self-contained explorer page with a module strip, gate mix, wire filter and paged gate list, for invsqrt bb676b95](entries/2026-11-25-bench-view-invsqrt.md) (positive)
 - 2026-11-25: [bench index: a sha-keyed per-circuit index with inferred modules, built for invsqrt bb676b95 in 0.8 s](entries/2026-11-25-bench-index-invsqrt.md) (positive)
 
+## classical-simulation
+
+- 2026-12-04: [DQI: the public circuit's conditioned CX blocks compose to the identity on the syndrome wires and sit around single CZ gates; they are free phase synthesis, not a multiplication stage](entries/2026-12-04-dqi-conditioned-blocks-are-phase-synthesis.md) (negative)
+
 ## co-design
 
 - 2026-11-12: [A loader whose cost is the table's GF(2) rank works, but our fit stalls at 0.029 and a rank budget cannot be imposed after rounding](entries/2026-11-12-dfthcsos-codesign.md) (negative)
@@ -210,6 +214,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## linear-form-tracking
 
+- 2026-12-04: [DQI: the public circuit's conditioned CX blocks compose to the identity on the syndrome wires and sit around single CZ gates; they are free phase synthesis, not a multiplication stage](entries/2026-12-04-dqi-conditioned-blocks-are-phase-synthesis.md) (negative)
 - 2026-12-04: [DQI: the public 141f02ac runs a classically controlled in-place linear stage on the syndrome registers (462k conditioned CX in its first 40k T, 20.5M conditioned bit ops); fixed4 has none](entries/2026-12-04-dqi-classical-controlled-linear-stage.md) (positive)
 
 ## literature

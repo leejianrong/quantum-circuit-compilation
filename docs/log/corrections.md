@@ -4,6 +4,7 @@
 
 Earlier claims that turned out to be wrong. The original entry is never rewritten; it gets a pointer to the entry that corrects it.
 
+- 2026-12-04: [DQI: the public circuit's conditioned CX blocks compose to the identity on the syndrome wires and sit around single CZ gates; they are free phase synthesis, not a multiplication stage](entries/2026-12-04-dqi-conditioned-blocks-are-phase-synthesis.md) corrects [2026-12-04-dqi-classical-controlled-linear-stage](entries/2026-12-04-dqi-classical-controlled-linear-stage.md)
 - 2026-11-29: [DQI: the E-dependent phase work costs the same in fixed4 and the public circuit (45.0k against 44.3k T); the 64k of the 65.8k gap is in the E-independent arithmetic](entries/2026-11-29-dqi-e-phase-not-the-gap.md) corrects [2026-11-28-dqi-fixed4-vs-public-profile](entries/2026-11-28-dqi-fixed4-vs-public-profile.md)
 - 2026-11-24: [Correction: the public v17 generator does ship search code (window search and evolve_cuts); our vendored copy leaves it out](entries/2026-11-24-search-code-in-v17-correction.md) corrects [2026-11-23-adjacent-fields-verified](entries/2026-11-23-adjacent-fields-verified.md)
 - 2026-11-17: [Correction: routing under a measured flag is not a valid way to remove the DQI CSWAPs](entries/2026-11-17-dqi-70x-correction.md) corrects [2026-11-17-dqi-70x-study](entries/2026-11-17-dqi-70x-study.md)
