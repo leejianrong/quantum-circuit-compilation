@@ -8,6 +8,7 @@ Project and infrastructure work (the harness, the dashboard, the Kaggle runners,
 
 | Date | Type | Benchmark | Outcome | Entry | PRs |
 |---|---|---|---|---|---|
+| 2026-12-04 | experiment | dqi | positive | [DQI: the public 141f02ac runs a classically controlled in-place linear stage on the syndrome registers (462k conditioned CX in its first 40k T, 20.5M conditioned bit ops); fixed4 has none](entries/2026-12-04-dqi-classical-controlled-linear-stage.md) |  |
 | 2026-12-03 | experiment | dqi | positive | [DQI: 79% of fixed4's CCX sit in two register-level kernels (runs of 42 and 99); the public 141f02ac has 3% there and 70% as single gates, with the same 9-gate block count](entries/2026-12-03-dqi-kernel-run-lengths.md) |  |
 | 2026-11-29 | experiment | dqi | positive | [DQI: the public 141f02ac applies 90% or more of its Toffolis directly to the 840 syndrome wires from the first gate; fixed4 reads them as controls into a 33-wire workspace for its first 70k T](entries/2026-11-29-dqi-public-works-in-place-on-s.md) |  |
 | 2026-11-29 | experiment | dqi | positive | [DQI: the public 141f02ac is cheaper on both sides of the scan (-33k forward, -32k return) and has no narrow in-place extractor; fixed4 spends 157k T in one](entries/2026-11-29-dqi-public-has-no-narrow-extractor.md) |  |

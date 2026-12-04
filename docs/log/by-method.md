@@ -33,6 +33,10 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-29: [DQI: the E-dependent phase work costs the same in fixed4 and the public circuit (45.0k against 44.3k T); the 64k of the 65.8k gap is in the E-independent arithmetic](entries/2026-11-29-dqi-e-phase-not-the-gap.md) (correction)
 
+## conditioned-gates
+
+- 2026-12-04: [DQI: the public 141f02ac runs a classically controlled in-place linear stage on the syndrome registers (462k conditioned CX in its first 40k T, 20.5M conditioned bit ops); fixed4 has none](entries/2026-12-04-dqi-classical-controlled-linear-stage.md) (positive)
+
 ## conditions
 
 - 2026-11-19: [DQI: the public 70x circuit conditions its gates the same way we do; the gap is unconditioned Toffolis (our 12,384 CSWAPs)](entries/2026-11-19-dqi-condition-statistics.md) (negative)
@@ -203,6 +207,10 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-19: [S4 stage 2: a Lambda-penalised fit reaches the public Lambda (283.6 against 283.3); the Lambda gap was a basin](entries/2026-11-19-spike-s4-penalised-fit.md) (positive)
 - 2026-11-17: [S4 stage 1: joint rotation lowers our dfthcsos lambda_eff 7.7% for free; the one-body part is not the gap, the weights are](entries/2026-11-17-spike-s4-lambda-gauge.md) (inconclusive)
+
+## linear-form-tracking
+
+- 2026-12-04: [DQI: the public 141f02ac runs a classically controlled in-place linear stage on the syndrome registers (462k conditioned CX in its first 40k T, 20.5M conditioned bit ops); fixed4 has none](entries/2026-12-04-dqi-classical-controlled-linear-stage.md) (positive)
 
 ## literature
 
