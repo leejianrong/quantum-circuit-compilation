@@ -72,6 +72,7 @@ nav = [
     { "look-ahead analysis and Lanczos trims" = "experiments/dqi-lookahead.md" },
     { "the reciprocal-polynomial scan, design and classical prototype" = "experiments/dqi-psi.md" },
     { "cutting qubits in our own divstep decoder" = "experiments/dqi-qubits.md" },
+    { "what it would take to reproduce, then beat, the public DQI circuit" = "experiments/dqi-public-reproduction-plan.md" },
     { "DQI small-field instances" = "experiments/dqi-small-instances.md" },
     { "what the 892-qubit circuit's structure says" = "experiments/dqi-stage2.md" },
     { "how the 889-qubit builder is put together, and where our 2.1% is" = "experiments/dqi-syed-decode.md" },

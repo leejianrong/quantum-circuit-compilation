@@ -36,6 +36,7 @@ Entries grouped by the benchmark they concern.
 ## dqi
 
 - 2026-12-07: [DQI: the public circuit starts with a global CX mixing of the syndrome, then Toffolis of linear forms into a few accumulators; two rounds describe its structure but do not give a stage design](entries/2026-12-07-dqi-public-early-structure-degree-probe.md) (inconclusive)
+- 2026-12-07: [DQI parked by owner decision; reproduction plan written: read the terms, name the map, then build a product-term optimiser](entries/2026-12-07-dqi-parked-reproduction-plan.md) (n/a)
 - 2026-12-04: [DQI: the public circuit's conditioned CX blocks compose to the identity on the syndrome wires and sit around single CZ gates; they are free phase synthesis, not a multiplication stage](entries/2026-12-04-dqi-conditioned-blocks-are-phase-synthesis.md) (negative)
 - 2026-12-04: [DQI: the public 141f02ac runs a classically controlled in-place linear stage on the syndrome registers (462k conditioned CX in its first 40k T, 20.5M conditioned bit ops); fixed4 has none](entries/2026-12-04-dqi-classical-controlled-linear-stage.md) (positive)
 - 2026-12-03: [DQI: 79% of fixed4's CCX sit in two register-level kernels (runs of 42 and 99); the public 141f02ac has 3% there and 70% as single gates, with the same 9-gate block count](entries/2026-12-03-dqi-kernel-run-lengths.md) (positive)

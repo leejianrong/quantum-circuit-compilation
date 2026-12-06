@@ -268,6 +268,10 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-29: [DQI: the public 141f02ac is cheaper on both sides of the scan (-33k forward, -32k return) and has no narrow in-place extractor; fixed4 spends 157k T in one](entries/2026-11-29-dqi-public-has-no-narrow-extractor.md) (positive)
 
+## planning
+
+- 2026-12-07: [DQI parked by owner decision; reproduction plan written: read the terms, name the map, then build a product-term optimiser](entries/2026-12-07-dqi-parked-reproduction-plan.md) (n/a)
+
 ## port
 
 - 2026-11-22: [invsqrt port v17 Stage C1: our driver reproduces 70fe5f79 byte for byte, with a ledger row per stage](entries/2026-11-22-invsqrt-v17-driver.md) (positive)
