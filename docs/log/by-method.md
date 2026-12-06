@@ -27,6 +27,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## classical-simulation
 
+- 2026-12-07: [DQI: the public circuit starts with a global CX mixing of the syndrome, then Toffolis of linear forms into a few accumulators; two rounds describe its structure but do not give a stage design](entries/2026-12-07-dqi-public-early-structure-degree-probe.md) (inconclusive)
 - 2026-12-04: [DQI: the public circuit's conditioned CX blocks compose to the identity on the syndrome wires and sit around single CZ gates; they are free phase synthesis, not a multiplication stage](entries/2026-12-04-dqi-conditioned-blocks-are-phase-synthesis.md) (negative)
 
 ## co-design
@@ -98,6 +99,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-12: [Lanczos failures (0.75% of shots) cannot be fixed locally; a rank-42 multiplier and tower inversions cut Toffolis to 905k instead](entries/2026-11-12-dqi-failures.md) (positive)
 - 2026-11-12: [Our first DQI decoder (divsteps plus a GF(2^6) tower) has 4.8x fewer Toffolis than the reference but only 18% lower Q^2 T](entries/2026-11-12-dqi-divstep-v0.md) (positive)
 - 2026-11-12: [DQI reference: 73% of its 5,725,461 Toffolis are two Euclid passes, and every qubit counts twice](entries/2026-11-12-dqi-cost-drivers.md) (positive)
+
+## degree-probe
+
+- 2026-12-07: [DQI: the public circuit starts with a global CX mixing of the syndrome, then Toffolis of linear forms into a few accumulators; two rounds describe its structure but do not give a stage design](entries/2026-12-07-dqi-public-early-structure-degree-probe.md) (inconclusive)
 
 ## docs
 
