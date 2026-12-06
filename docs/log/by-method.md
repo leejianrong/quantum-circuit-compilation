@@ -229,6 +229,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## loader
 
+- 2026-12-07: [dfthcsos: our matroid pair planner cannot plan the public 7-bit words at all: 35 planes per batch gives an odd span of 525, and it only pairs](entries/2026-12-07-dfthcsos-pair-planner-on-public-words.md) (inconclusive)
 - 2026-11-15: [syed3000's 11.31x table is output only; our loader code could load it at 9.06x today, and matching 11.31 is not a win](entries/2026-11-15-dfthcsos-syed-decode.md) (correction)
 - 2026-11-13: [With public ideas allowed, our own ANF loader lifts an 11-bit own table to ratio 2.50, but fit basin (Lambda) and 8-bit rounding still block the frontier](entries/2026-11-13-dfthcsos-stage2.md) (positive)
 - 2026-11-12: [A fully own dfthcsos circuit passes the verifier (ratio 1.98 at 11 bits); the gap to 6.85 is bit width and lambda_eff](entries/2026-11-12-dfthcsos-structured.md) (positive)
@@ -241,6 +242,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-13: [Our own table cannot reach 8 bits: every rounding schedule leaves about 0.025 of noise, and the gentle end of the schedule is not the problem](entries/2026-11-13-dfthcsos-eight-bit.md) (negative)
 - 2026-11-12: [Seven-bit angle words fail error_2 by 8.8x, and even a passing 7-bit table would save only about 3%](entries/2026-11-12-dfthcsos-low-brot.md) (negative)
 - 2026-11-12: [A cost model reproduces the verifier's dfthcsos score to nine digits and shows the loaders, not the factorization shape, carry the 11.2x gain](entries/2026-11-12-dfthcsos-cost-model.md) (positive)
+
+## matroid-planner
+
+- 2026-12-07: [dfthcsos: our matroid pair planner cannot plan the public 7-bit words at all: 35 planes per batch gives an odd span of 525, and it only pairs](entries/2026-12-07-dfthcsos-pair-planner-on-public-words.md) (inconclusive)
 
 ## multiplicative-complexity
 

@@ -74,6 +74,7 @@ Entries grouped by the benchmark they concern.
 
 ## dfthcsos
 
+- 2026-12-07: [dfthcsos: our matroid pair planner cannot plan the public 7-bit words at all: 35 planes per batch gives an odd span of 525, and it only pairs](entries/2026-12-07-dfthcsos-pair-planner-on-public-words.md) (inconclusive)
 - 2026-11-28: [dfthcsos: a penalised fit at the public 7-bit shape (9, 127, 46) does not survive 7-bit or 8-bit rounding, 0.180 and 0.119 against a 0.02 gate](entries/2026-11-28-dfthcsos-7bit-negative.md) (negative)
 - 2026-11-26: [dfthcsos: the 4.07x gap to the public package is T x Q, and nearly all of it is brot 7 against 11](entries/2026-11-26-dfthcsos-gap-breakdown.md) (positive)
 - 2026-11-22: [v17 dfthcsos generator read: the public 8-bit table is a code-constrained, weight-refit table, and the field is tied at parts per million](entries/2026-11-22-dfthcsos-v17-generator-reading.md) (negative)
