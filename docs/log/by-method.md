@@ -36,6 +36,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## co-design
 
+- 2026-12-07: [dfthcsos loader probe: public batch 8 is a pure bilinear plan of 123 products on a table that is not generic; beating it needs table and loader co-design](entries/2026-12-07-dfthcsos-loader-probe-codesign.md) (negative)
 - 2026-11-12: [A loader whose cost is the table's GF(2) rank works, but our fit stalls at 0.029 and a rank budget cannot be imposed after rounding](entries/2026-11-12-dfthcsos-codesign.md) (negative)
 
 ## condition-taint
@@ -244,6 +245,7 @@ Entries grouped by the `methods` tags in their front matter.
 ## loader-structure
 
 - 2026-12-07: [dfthcsos public loaders: 82 line ANDs plus 96 to 123 direct products on a CX-mixed address register; the product count is far below our planner's](entries/2026-12-07-dfthcsos-public-loader-decode.md) (inconclusive)
+- 2026-12-07: [dfthcsos loader probe: public batch 8 is a pure bilinear plan of 123 products on a table that is not generic; beating it needs table and loader co-design](entries/2026-12-07-dfthcsos-loader-probe-codesign.md) (negative)
 
 ## low-bit
 
@@ -487,6 +489,10 @@ Entries grouped by the `methods` tags in their front matter.
 ## table-polish
 
 - 2026-12-07: [dfthcsos public table sits on both error gates and the E_gap floor; polish headroom is 0.27% of lambda_eff at best, not pursued](entries/2026-12-07-dfthcsos-table-polish-headroom.md) (negative)
+
+## tensor-rank
+
+- 2026-12-07: [dfthcsos loader probe: public batch 8 is a pure bilinear plan of 123 products on a table that is not generic; beating it needs table and loader co-design](entries/2026-12-07-dfthcsos-loader-probe-codesign.md) (negative)
 
 ## toffoli-roles
 
