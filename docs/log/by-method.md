@@ -22,6 +22,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## circuit-viewer
 
+- 2026-12-08: [Dashboard Circuit lab, phase 1: per-benchmark optimisation history and a lever map from the log](entries/2026-12-08-dashboard-circuit-lab-phase1.md) (positive)
 - 2026-11-25: [Circuit Explorer: invsqrt firing counts take 38 s, so the exact tier is cheap; the Circuits tab joins make plots-readme; no old analysis script is retired](entries/2026-11-25-explorer-exact-tier-and-plots.md) (positive)
 - 2026-11-25: [Circuit Explorer covers DQI and dfthcsos: DQI's 70 million instructions index in 71 s, and modules now come from width plus Toffoli and classical density](entries/2026-11-25-explorer-dqi-dfthcsos.md) (positive)
 - 2026-11-25: [Circuits tab in the dashboard: make circuits runs before make dashboard, and bench promote builds the page for a promoted invsqrt circuit](entries/2026-11-25-circuits-tab.md) (positive)
@@ -82,6 +83,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## dashboard
 
+- 2026-12-08: [Dashboard Circuit lab, phase 1: per-benchmark optimisation history and a lever map from the log](entries/2026-12-08-dashboard-circuit-lab-phase1.md) (positive)
 - 2026-11-25: [Circuits tab in the dashboard: make circuits runs before make dashboard, and bench promote builds the page for a promoted invsqrt circuit](entries/2026-11-25-circuits-tab.md) (positive)
 
 ## dataflow
