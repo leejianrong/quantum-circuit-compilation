@@ -122,8 +122,10 @@ def search_cuts(
     total = 0
     for t in range(tries):
         trial = [list(c) for c in cuts]
+        # the kernel dimension must stay even for a perfect pairing: an odd span needs one single cut first
+        step = 1 if (LO * no - total) % 2 else 2
         added = 0
-        for _ in range(2):  # the kernel dimension must stay even for a perfect pairing
+        for _ in range(step):
             pi = rng.randrange(len(parts))
             if not ann[pi]:
                 continue
@@ -135,13 +137,13 @@ def search_cuts(
                 continue
             trial[pi].append(phi)
             added += 1
-        if added != 2 or any(len(gf2_basis(c)) != len(c) for c in trial):
+        if added != step or any(len(gf2_basis(c)) != len(c) for c in trial):
             continue
         pairs = [(a, b) for a, b, *_ in candidates(parts, trial, no)]
         rank, span = parity_rank(pairs, seed=1)
-        if rank == span and span == LO * no - (total + 2):
+        if rank == span and span == LO * no - (total + step):
             cuts = trial
-            total += 2
+            total += step
             if verbose:
                 print(f"try {t}: cuts {total}, products {span // 2}", flush=True)
     return cuts

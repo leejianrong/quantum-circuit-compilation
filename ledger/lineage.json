@@ -499,13 +499,19 @@
      "from": "lightningv08, Kaggle notebook \"Bezout-Schur + 5-Word QROM\" (https://www.kaggle.com/code/lightningv08/bezout-schur-5-word-qrom), markdown only; pi-gauge credited there to Atakan Aldemir; the domain statement to Kaggle discussion 753092 (Khattar)",
      "generator": "`src/dfthcsos_gen/post.py` (`half`), `src/dfthcsos_gen/anf.py` (`sign_ext`)",
      "technique": "Half-circle angle words (pi-gauge): bit brot-1 equals bit brot-2, so one plane per word is a CNOT; five words of 8 bits in 123 qubits with a 72-qubit monomial cache; coordinates (output bit) x (low monomial) paired two per Toffoli, kernel relations among the hi-functions remove products"
+    },
+    {
+     "date": "2026-12-07",
+     "from": "package 24516e97/aa9b2f60, lineage as in the 2026-11-26 rows",
+     "generator": "`src/dfthcsos_gen/matroid.py`, `docs/log/entries/2026-12-07-dfthcsos-pair-planner-odd-span-fixed.md`",
+     "technique": "dfthcsos pair planner odd-span fix (QCC-16, 2026-12-07): our own `search_cuts` change; public words read as data, public loader gate count read for comparison. Nothing copied."
     }
    ],
    "kind": "ours",
    "label": "our dfthcsos generator",
    "licence": "ours (Apache-2.0)",
    "no_licence": false,
-   "note": "6 technique(s) learned and rewritten; see docs/PROVENANCE.md",
+   "note": "7 technique(s) learned and rewritten; see docs/PROVENANCE.md",
    "sources": []
   },
   {
