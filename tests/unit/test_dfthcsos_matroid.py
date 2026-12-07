@@ -32,3 +32,19 @@ def test_paired_plan_loads_exactly_on_reachable_words() -> None:
         got = (sim.read_across_shots(reg).astype(np.int64) * (1 << np.arange(brot))[:, None]).sum(axis=0)
         assert (got == delta[:, w]).all()
     assert not sim.read_across_shots(km.array([km.q(i) for i in range(n + j * brot, circ.num_qubits)])).any()
+
+
+def test_odd_plane_count_gets_a_plan_after_one_single_cut() -> None:
+    rng = np.random.default_rng(1)
+    delta = rng.integers(0, 1 << 3, size=(70, 1))  # genuine 3-bit words, no sign extension: 3 planes
+    planes, h = mt.planes_for(delta, 3, 4, False)
+    no = planes.shape[0]
+    assert (15 * no) % 2 == 1
+    mats, _ = mt.cross_tensor(planes, h)
+    parts = mt.make_parts(0)
+    assert mt.plan_products(planes, h, parts, [[] for _ in parts]) is None  # odd span: no pairing
+    cuts = mt.search_cuts(mats, no, parts, 6, 0)
+    assert sum(len(c) for c in cuts) % 2 == 1
+    prods = mt.plan_products(planes, h, parts, cuts)
+    assert prods is not None
+    assert len(prods) <= (15 * no - sum(len(c) for c in cuts)) // 2

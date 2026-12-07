@@ -8,6 +8,10 @@ Entries grouped by the `methods` tags in their front matter.
 
 - 2026-11-28: [dfthcsos: a penalised fit at the public 7-bit shape (9, 127, 46) does not survive 7-bit or 8-bit rounding, 0.180 and 0.119 against a 0.02 gate](entries/2026-11-28-dfthcsos-7bit-negative.md) (negative)
 
+## ANF-loader
+
+- 2026-12-07: [dfthcsos pair planner fixed for odd plane counts: plans the public words but needs 294 T against the public 245](entries/2026-12-07-dfthcsos-pair-planner-odd-span-fixed.md) (negative)
+
 ## brainstorm
 
 - 2026-11-22: [Broad pass over adjacent fields: our scores are AND-count and width minimisation, a problem cryptography and logic synthesis already know](entries/2026-11-22-adjacent-fields-ideas.md) (n/a)
@@ -242,6 +246,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-13: [Our own table cannot reach 8 bits: every rounding schedule leaves about 0.025 of noise, and the gentle end of the schedule is not the problem](entries/2026-11-13-dfthcsos-eight-bit.md) (negative)
 - 2026-11-12: [Seven-bit angle words fail error_2 by 8.8x, and even a passing 7-bit table would save only about 3%](entries/2026-11-12-dfthcsos-low-brot.md) (negative)
 - 2026-11-12: [A cost model reproduces the verifier's dfthcsos score to nine digits and shows the loaders, not the factorization shape, carry the 11.2x gain](entries/2026-11-12-dfthcsos-cost-model.md) (positive)
+
+## matroid-pairing
+
+- 2026-12-07: [dfthcsos pair planner fixed for odd plane counts: plans the public words but needs 294 T against the public 245](entries/2026-12-07-dfthcsos-pair-planner-odd-span-fixed.md) (negative)
 
 ## matroid-planner
 
