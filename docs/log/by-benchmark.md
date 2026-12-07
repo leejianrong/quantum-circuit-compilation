@@ -6,6 +6,7 @@ Entries grouped by the benchmark they concern.
 
 ## invsqrt
 
+- 2026-12-07: [Pebbling and width on the 37-qubit bb676b95 in best/: 0 of 451 repeats holdable, 340 peak segments](entries/2026-12-07-invsqrt-pebbling-37q.md) (negative)
 - 2026-11-24: [Correction: the public v17 generator does ship search code (window search and evolve_cuts); our vendored copy leaves it out](entries/2026-11-24-search-code-in-v17-correction.md) (correction)
 - 2026-11-24: [Exact SAT synthesis of the 128-row invsqrt table: each output bit needs at least 4 ANDs, and the method stops scaling at k = 3](entries/2026-11-24-loader-exact-synthesis-infeasible.md) (negative)
 - 2026-11-24: [Pebbling bound on the 43-qubit line: all 473 repeated Toffoli products span the peak width, so holding saves nothing](entries/2026-11-24-invsqrt-pebbling-bound.md) (negative)

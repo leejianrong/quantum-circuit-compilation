@@ -8,6 +8,7 @@ Project and infrastructure work (the harness, the dashboard, the Kaggle runners,
 
 | Date | Type | Benchmark | Outcome | Entry | PRs |
 |---|---|---|---|---|---|
+| 2026-12-07 | experiment | invsqrt | negative | [Pebbling and width on the 37-qubit bb676b95 in best/: 0 of 451 repeats holdable, 340 peak segments](entries/2026-12-07-invsqrt-pebbling-37q.md) |  |
 | 2026-12-07 | experiment | dqi | inconclusive | [DQI: the public circuit starts with a global CX mixing of the syndrome, then Toffolis of linear forms into a few accumulators; two rounds describe its structure but do not give a stage design](entries/2026-12-07-dqi-public-early-structure-degree-probe.md) |  |
 | 2026-12-07 | decision | dqi | n/a | [DQI parked by owner decision; reproduction plan written: read the terms, name the map, then build a product-term optimiser](entries/2026-12-07-dqi-parked-reproduction-plan.md) |  |
 | 2026-12-07 | experiment | dfthcsos | inconclusive | [dfthcsos: our matroid pair planner cannot plan the public 7-bit words at all: 35 planes per batch gives an odd span of 525, and it only pairs](entries/2026-12-07-dfthcsos-pair-planner-on-public-words.md) |  |
