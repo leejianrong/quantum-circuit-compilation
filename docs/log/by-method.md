@@ -253,6 +253,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## pebbling
 
+- 2026-12-07: [Pebbling and width on the 37-qubit bb676b95 in best/: 0 of 451 repeats holdable, 340 peak segments](entries/2026-12-07-invsqrt-pebbling-37q.md) (negative)
 - 2026-11-24: [Pebbling bound on the 43-qubit line: all 473 repeated Toffoli products span the peak width, so holding saves nothing](entries/2026-11-24-invsqrt-pebbling-bound.md) (negative)
 
 ## peephole
@@ -359,6 +360,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## rematerialisation
 
+- 2026-12-07: [Pebbling and width on the 37-qubit bb676b95 in best/: 0 of 451 repeats holdable, 340 peak segments](entries/2026-12-07-invsqrt-pebbling-37q.md) (negative)
 - 2026-11-24: [Pebbling bound on the 43-qubit line: all 473 repeated Toffoli products span the peak width, so holding saves nothing](entries/2026-11-24-invsqrt-pebbling-bound.md) (negative)
 
 ## reproduction
@@ -503,6 +505,7 @@ Entries grouped by the `methods` tags in their front matter.
 
 ## width-profile
 
+- 2026-12-07: [Pebbling and width on the 37-qubit bb676b95 in best/: 0 of 451 repeats holdable, 340 peak segments](entries/2026-12-07-invsqrt-pebbling-37q.md) (negative)
 - 2026-11-24: [Pebbling bound on the 43-qubit line: all 473 repeated Toffoli products span the peak width, so holding saves nothing](entries/2026-11-24-invsqrt-pebbling-bound.md) (negative)
 - 2026-11-22: [S2 on the v17 line: one qubit is 39 Toffolis, but the 43-qubit peak spans 27% of the steps in 287 segments](entries/2026-11-22-invsqrt-v17-width-profile.md) (negative)
 
