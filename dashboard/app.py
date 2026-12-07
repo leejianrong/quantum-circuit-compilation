@@ -15,7 +15,7 @@ from starlette.routing import Mount
 from starlette.staticfiles import StaticFiles
 
 from bench import experiments, ledger, plots
-from dashboard import circuits, circuits_view, cost_view, data, lineage_view, runs_view
+from dashboard import circuits, circuits_view, cost_view, data, lab_view, lineage_view, runs_view
 
 OURS = plots.COLORS["score"]
 PUBLIC = plots.COLORS["frontier"]
@@ -296,6 +296,7 @@ TABS: list[tuple[str, Tab]] = [
     ("Anatomy", lambda i: runs_view.anatomy_tab(i.rows)),
     ("Verifier theatre", lambda i: runs_view.theatre_tab(i.rows)),
     ("Circuits", lambda i: circuits_view.circuits_tab()),
+    ("Circuit lab", lambda i: lab_view.lab_tab(i.rows)),
 ]
 
 

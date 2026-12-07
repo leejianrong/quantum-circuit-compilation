@@ -8,6 +8,7 @@ Project and infrastructure work (the harness, the dashboard, the Kaggle runners,
 
 | Date | Type | Benchmark | Outcome | Entry | PRs |
 |---|---|---|---|---|---|
+| 2026-12-08 | decision | infra | positive | [Dashboard Circuit lab, phase 1: per-benchmark optimisation history and a lever map from the log](entries/2026-12-08-dashboard-circuit-lab-phase1.md) |  |
 | 2026-12-07 | experiment | invsqrt | negative | [Pebbling and width on the 37-qubit bb676b95 in best/: 0 of 451 repeats holdable, 340 peak segments](entries/2026-12-07-invsqrt-pebbling-37q.md) |  |
 | 2026-12-07 | experiment | dqi | inconclusive | [DQI: the public circuit starts with a global CX mixing of the syndrome, then Toffolis of linear forms into a few accumulators; two rounds describe its structure but do not give a stage design](entries/2026-12-07-dqi-public-early-structure-degree-probe.md) |  |
 | 2026-12-07 | decision | dqi | n/a | [DQI parked by owner decision; reproduction plan written: read the terms, name the map, then build a product-term optimiser](entries/2026-12-07-dqi-parked-reproduction-plan.md) |  |

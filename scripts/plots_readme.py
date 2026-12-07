@@ -25,6 +25,7 @@ TABS = {
     "Verifier theatre": "dashboard-theatre.png",
     "Lineage": "dashboard-lineage.png",
     "Circuits": "dashboard-circuits.png",
+    "Circuit lab": "dashboard-lab.png",
 }
 
 
