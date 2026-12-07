@@ -241,6 +241,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-12: [A cost model reproduces the verifier's dfthcsos score to nine digits and shows the loaders, not the factorization shape, carry the 11.2x gain](entries/2026-11-12-dfthcsos-cost-model.md) (positive)
 - 2026-11-12: [A loader whose cost is the table's GF(2) rank works, but our fit stalls at 0.029 and a rank budget cannot be imposed after rounding](entries/2026-11-12-dfthcsos-codesign.md) (negative)
 
+## loader-structure
+
+- 2026-12-07: [dfthcsos public loaders: 82 line ANDs plus 96 to 123 direct products on a CX-mixed address register; the product count is far below our planner's](entries/2026-12-07-dfthcsos-public-loader-decode.md) (inconclusive)
+
 ## low-bit
 
 - 2026-11-13: [Our own table cannot reach 8 bits: every rounding schedule leaves about 0.025 of noise, and the gentle end of the schedule is not the problem](entries/2026-11-13-dfthcsos-eight-bit.md) (negative)
@@ -462,6 +466,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-11-14: [Our DQI circuit is 2.1% behind syed3000's, not where first guessed; the fused-finish switch fails with 1,512 of 3,072 phase errors](entries/2026-11-14-dqi-gap-survey.md) (inconclusive)
 - 2026-11-13: [The 892-qubit public DQI circuit works in place on the 840 syndrome qubits plus 52, and a quadratic-extension pivot removes the failures](entries/2026-11-13-dqi-stage2.md) (positive)
 
+## static-analysis
+
+- 2026-12-07: [dfthcsos public loaders: 82 line ANDs plus 96 to 123 direct products on a CX-mixed address register; the product count is far below our planner's](entries/2026-12-07-dfthcsos-public-loader-decode.md) (inconclusive)
+
 ## study
 
 - 2026-11-19: [DQI: the public 70x circuit conditions its gates the same way we do; the gap is unconditioned Toffolis (our 12,384 CSWAPs)](entries/2026-11-19-dqi-condition-statistics.md) (negative)
@@ -475,6 +483,10 @@ Entries grouped by the `methods` tags in their front matter.
 ## survey
 
 - 2026-11-14: [Our DQI circuit is 2.1% behind syed3000's, not where first guessed; the fused-finish switch fails with 1,512 of 3,072 phase errors](entries/2026-11-14-dqi-gap-survey.md) (inconclusive)
+
+## table-polish
+
+- 2026-12-07: [dfthcsos public table sits on both error gates and the E_gap floor; polish headroom is 0.27% of lambda_eff at best, not pursued](entries/2026-12-07-dfthcsos-table-polish-headroom.md) (negative)
 
 ## toffoli-roles
 
@@ -516,6 +528,10 @@ Entries grouped by the `methods` tags in their front matter.
 - 2026-12-07: [Pebbling and width on the 37-qubit bb676b95 in best/: 0 of 451 repeats holdable, 340 peak segments](entries/2026-12-07-invsqrt-pebbling-37q.md) (negative)
 - 2026-11-24: [Pebbling bound on the 43-qubit line: all 473 repeated Toffoli products span the peak width, so holding saves nothing](entries/2026-11-24-invsqrt-pebbling-bound.md) (negative)
 - 2026-11-22: [S2 on the v17 line: one qubit is 39 Toffolis, but the 43-qubit peak spans 27% of the steps in 287 segments](entries/2026-11-22-invsqrt-v17-width-profile.md) (negative)
+
+## word-moves
+
+- 2026-12-07: [dfthcsos public table sits on both error gates and the E_gap floor; polish headroom is 0.27% of lambda_eff at best, not pursued](entries/2026-12-07-dfthcsos-table-polish-headroom.md) (negative)
 
 ## working-set
 

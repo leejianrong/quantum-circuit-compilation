@@ -75,6 +75,8 @@ Entries grouped by the benchmark they concern.
 
 ## dfthcsos
 
+- 2026-12-07: [dfthcsos public table sits on both error gates and the E_gap floor; polish headroom is 0.27% of lambda_eff at best, not pursued](entries/2026-12-07-dfthcsos-table-polish-headroom.md) (negative)
+- 2026-12-07: [dfthcsos public loaders: 82 line ANDs plus 96 to 123 direct products on a CX-mixed address register; the product count is far below our planner's](entries/2026-12-07-dfthcsos-public-loader-decode.md) (inconclusive)
 - 2026-12-07: [dfthcsos: our matroid pair planner cannot plan the public 7-bit words at all: 35 planes per batch gives an odd span of 525, and it only pairs](entries/2026-12-07-dfthcsos-pair-planner-on-public-words.md) (inconclusive)
 - 2026-12-07: [dfthcsos pair planner fixed for odd plane counts: plans the public words but needs 294 T against the public 245](entries/2026-12-07-dfthcsos-pair-planner-odd-span-fixed.md) (negative)
 - 2026-11-28: [dfthcsos: a penalised fit at the public 7-bit shape (9, 127, 46) does not survive 7-bit or 8-bit rounding, 0.180 and 0.119 against a 0.02 gate](entries/2026-11-28-dfthcsos-7bit-negative.md) (negative)
